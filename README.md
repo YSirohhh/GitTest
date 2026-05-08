@@ -16,7 +16,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/YSir/GitTest.git
+git clone https://github.com/YSirohhh/GitTest.git
 cd GitTest
 ```
 
